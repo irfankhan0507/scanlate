@@ -1,0 +1,7 @@
+{
+  "name": "ScanLate",
+  "description": "College Latecomer Attendance System using ID Card Scanning",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
